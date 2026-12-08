@@ -1,0 +1,26 @@
+﻿Event.Id,Event.Date,Location,Country,Make,Model,Injury.Severity,Total.Fatal.Injuries,Weather.Condition,Temp_Max_C,Precipitacao_mm,Vento_Max_kmh,Pais_Origem,Porte_Fabricante,Frota_Ativa_Estimada
+20200102X30206,2020-01-02,"Kenansville, NC",United States,CIRRUS,SR22,Non-Fatal,0.0,VMC,15.1,6.8,11.0,Estados Unidos,Médio (Aviação Geral),9000.0
+20200121X21657,2020-01-02,"Van Nuys, CA",United States,GULFSTREAM,G IV,Non-Fatal,0.0,VMC,19.5,0.0,25.5,Não Mapeado,Outros / Experimental,1000.0
+20200105X63521,2020-01-04,"Morristown, NJ",United States,BEECH,200,Non-Fatal,0.0,IMC,8.9,4.5,14.9,Estados Unidos,Médio/Grande,38000.0
+20200107X14009,2020-01-04,"Mokelumne Hills, CA",United States,SUD AVIATION,SE 3130 ALOUETTE II,Non-Fatal,0.0,VMC,11.9,0.4,11.3,Não Mapeado,Outros / Experimental,1000.0
+20200107X20502,2020-01-04,"Twentynine Palms, CA",United States,CESSNA,150,Non-Fatal,0.0,VMC,25.9,0.2,16.1,Estados Unidos,Grande (Aviação Geral),150000.0
+20200105X53312,2020-01-05,"Cullman, AL",United States,VANS,VANS RV-6,Fatal,2.0,VMC,10.4,0.0,11.5,Não Mapeado,Outros / Experimental,1000.0
+20200105X93559,2020-01-05,"Rutherfordton, NC",United States,AMERICAN AVIATION,AA5,Non-Fatal,0.0,VMC,17.2,0.0,19.3,Não Mapeado,Outros / Experimental,1000.0
+20200106X65620,2020-01-06,"Newborn, GA",United States,CESSNA,172,Fatal,1.0,VMC,15.8,0.0,8.9,Estados Unidos,Grande (Aviação Geral),150000.0
+20200107X21841,2020-01-06,"El Monte, CA",United States,CESSNA,172H,Non-Fatal,0.0,VMC,29.1,0.6,9.5,Estados Unidos,Grande (Aviação Geral),150000.0
+20200109X13705,2020-01-07,"Norfolk, VA",United States,BEECH,23,Non-Fatal,0.0,VMC,14.4,2.9,41.2,Estados Unidos,Médio/Grande,38000.0
+20200115X15103,2020-01-07,"Buttwil, Eswatini",Eswatini,REIMS,F152,Fatal,1.0,,3.5,1.2,16.4,Não Mapeado,Outros / Experimental,1000.0
+20200108X75639,2020-01-08,"Preston, GA",United States,HUGHES,OH 6A,Non-Fatal,0.0,VMC,15.5,0.0,10.9,Não Mapeado,Outros / Experimental,1000.0
+20200109X13223,2020-01-08,"Palm Coast, FL",United States,CESSNA,172,Non-Fatal,0.0,VMC,16.5,0.0,14.3,Estados Unidos,Grande (Aviação Geral),150000.0
+20200109X21704,2020-01-08,"New York, NY",United States,BOEING,737,Non-Fatal,0.0,Unk,3.3,0.0,29.1,Estados Unidos,Gigante (Comercial),10500.0
+20200109X52615,2020-01-08,"Helena, MT",United States,PIPER,PA 23,Non-Fatal,0.0,VMC,0.8,0.3,21.7,Estados Unidos,Grande (Aviação Geral),75000.0
+20200125X54545,2020-01-10,"New Orleans, LA",United States,AIRBUS,A320,Non-Fatal,0.0,Unk,22.7,0.0,20.6,França/União Europeia,Gigante (Comercial),11000.0
+20200113X82223,2020-01-11,"Bandera, TX",United States,PIPER,PA46,Non-Fatal,0.0,VMC,17.5,0.0,31.2,Estados Unidos,Grande (Aviação Geral),75000.0
+20200112X30726,2020-01-12,"Billings, MT",United States,CESSNA,TR182,Fatal,4.0,VMC,1.5,0.1,22.7,Estados Unidos,Grande (Aviação Geral),150000.0
+20200113X34716,2020-01-12,"Fairbanks, AK",United States,PIPER,PA31,Non-Fatal,0.0,VMC,-23.4,0.0,22.8,Estados Unidos,Grande (Aviação Geral),75000.0
+20200115X40405,2020-01-13,"Hawthorne, CA",United States,AIRBORNE,XT912,Non-Fatal,0.0,VMC,14.8,0.0,10.9,Não Mapeado,Outros / Experimental,1000.0
+20200115X81659,2020-01-14,"St. Petersburg, FL",United States,MICHAEL A. WATSON,Velocity Elite RG,Non-Fatal,0.0,VMC,26.6,0.4,14.4,Não Mapeado,Outros / Experimental,1000.0
+20200115X02226,2020-01-15,"Nashua, NH",United States,MAGNI,M-24 PLUS,Non-Fatal,0.0,VMC,11.4,16.4,20.3,Não Mapeado,Outros / Experimental,1000.0
+20200115X23243,2020-01-15,"Coleman, FL",United States,VANS,VANS RV 9,Non-Fatal,0.0,VMC,18.3,0.0,14.2,Não Mapeado,Outros / Experimental,1000.0
+20200115X85405,2020-01-15,"Roy, UT",United States,CESSNA,T310,Fatal,1.0,VMC,15.6,4.3,48.0,Estados Unidos,Grande (Aviação Geral),150000.0
+20200116X45001,2020-01-16,"Titusville, FL",United States,RANS,S12,Non-Fatal,0.0,VMC,18.2,0.0,20.8,Não Mapeado,Outros / Experimental,1000.0
